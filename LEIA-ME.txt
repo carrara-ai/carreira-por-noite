@@ -1,0 +1,19 @@
+CARREIRA POR NOITE — PWA BETA
+
+O que é:
+Versão web instalável (PWA) do protótipo, com cadastro de carreiras, jogadores,
+mercado, tática, histórico e preparação de consulta contextual para IA.
+
+Como publicar de forma simples:
+1. Abra https://app.netlify.com/drop em um navegador.
+2. Faça upload/arraste a pasta descompactada deste ZIP (ou seus arquivos).
+3. Aguarde o endereço HTTPS do site.
+4. No iPhone, abra esse endereço no Safari.
+5. Toque em Compartilhar > Adicionar à Tela de Início.
+
+Importante:
+- Os dados são guardados no armazenamento local do navegador/dispositivo.
+- Faça backup frequente; limpar dados do Safari pode apagar as carreiras.
+- O assistente ainda prepara um prompt para enviar ao ChatGPT; IA automática dentro
+  do app exige um backend seguro e uma chave de API, que não deve ficar exposta no HTML.
+- Esta é uma beta de demonstração, não um serviço hospedado por nós.

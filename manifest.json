@@ -1,0 +1,21 @@
+{
+  "name": "Carreira por Noite - Central de Gestão",
+  "short_name": "Carreira Noite",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d110f",
+  "theme_color": "#101510",
+  "description": "Central visual para gerir carreiras no EA Sports FC/FIFA.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
